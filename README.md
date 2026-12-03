@@ -1,3 +1,3 @@
 # DreenkaDev
 
-**Software Engineer · AI Systems Builder**
+**Software Engineer · CySec**
